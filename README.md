@@ -4,7 +4,7 @@
 
 ## Executive Summary
 
-This report provides a comprehensive analysis of sales performance across regions, product categories, sales representatives, payment methods, and time periods. The objective is to identify key revenue drivers, profitable segments, sales trends, and business growth opportunities that support data-driven decision-making.
+This report provides a comprehensive analysis of sales performance across regions, product categories, sales representatives, and time periods. The objective is to identify key revenue drivers, profitable segments, sales trends, and business growth opportunities that support data-driven decision-making.
 
 ## Business Objectives
 
@@ -118,32 +118,6 @@ This report provides a comprehensive analysis of sales performance across region
 * Which representative achieved the highest average order value?
 
 ---
-
-# 5. Payment Method Analysis
-
-### Key Metrics
-
-* Revenue by Payment Method
-* Profit by Payment Method
-* Transactions by Payment Method
-* Payment Method Contribution %
-* Average Order Value by Payment Method
-
-### Business Insights
-
-* Identifies preferred payment options.
-* Evaluates profitability by payment channel.
-* Supports payment processing decisions.
-
-### Key Questions
-
-* Which payment method generates the highest revenue?
-* Which payment method generates the highest profit?
-* Which payment method is used most frequently?
-* Which payment method contributes most to sales?
-
----
-
 # 6. Time-Based Performance Analysis
 
 ### Key Metrics
